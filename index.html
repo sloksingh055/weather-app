@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App — Slok Singh</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<h1>🌦️ Weather App</h1>
+<p class="sub">Search a city — demo data included, live data optional.</p>
+<form id="search-form">
+<input id="city" type="text" placeholder="Enter city, e.g. Delhi" autocomplete="off">
+<button type="submit">Search 🔍</button>
+</form>
+<section id="result" class="card">
+<div class="icon" id="icon">🌤️</div>
+<h2 id="place">Delhi</h2>
+<p class="temp" id="temp">32°C</p>
+<p id="condition">Sunny (demo data)</p>
+<div class="stats">
+<div><span>💧 Humidity</span><strong id="humidity">45%</strong></div>
+<div><span>💨 Wind</span><strong id="wind">12 km/h</strong></div>
+<div><span>🌡️ Feels like</span><strong id="feels">34°C</strong></div>
+</div>
+</section>
+<p class="note" id="note">Showing demo data. Add an OpenWeather API key in app.js for live weather.</p>
+<footer>Built by Slok Singh · Team Gladiatior ⚔️</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
